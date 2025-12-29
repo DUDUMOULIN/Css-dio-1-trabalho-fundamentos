@@ -1,0 +1,116 @@
+body{
+    background-color: black;
+    color: white;
+    font-family:passifico;
+    background-position: center;
+    text-align: center;
+    box-shadow: 10px 10px 100px #00fff238
+}
+.banner{
+    background-image: url("/trabalho.dio/images/banner.png");
+    background-color: #00fff210;
+    background-size: cover;
+
+}
+.bannerbanner-content{
+    background-image: url("/trabalho.dio/images/banner.png");
+    padding: 20px;
+    margin:10px 350px 120px ;
+    left: 100px;
+    
+}
+
+#course-content{
+    margin: 10px 350px 120px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+button{
+    background-color:rgba(0, 0, 0, 0.445);
+    border: 2px solid rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: rgb(0, 89, 255);
+}
+h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: lightseagreen;
+}
+
+.module{
+    background-color: #8dd5ff67;
+    border-radius: 50px;
+    border: 2px solid rgba(255, 255, 255, 0.219);
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: left;
+    cursor: pointer;
+    top: 150px;
+}
+.diologo{
+    width: 200px;
+    height: auto;
+    margin-top: 20px;
+    margin: 3px solid white;
+}
+
+#professional-challenges{
+    margin: 10px 350px 120px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+p{
+    font-size: 18px;
+    line-height: 1;
+    margin-bottom: 2px;
+}
+.imagem{
+    width: 400px;
+    height: auto;
+    margin-top: 20px;
+    margin: 3px solid white;
+}
+.separador {
+  width: 100%;
+  height: 0.5px;
+  background-color: #00fff29d;
+  box-shadow: 40px 0px 10px #00fff2;
+}
+
+
+.bannerevolution{
+  width: 100%;
+  height: 500px;
+  background-image: url("/trabalho.dio/images/woman-code.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font: roboto;
+  
+}
+.escritabanner{
+  color: rgb(255, 255, 255);
+  padding-top: 200px;
+  font-size: 30px;
+  text-shadow: 5px 2px 4px #bc00f5;
+  text-align: left;
+  margin: 10px 10px 10px 10px;
+  opacity: 1;
+  transform: translateY(0); 
+}
+footer{
+    box-shadow: 10px 10px 100px #00fff238;
+}
